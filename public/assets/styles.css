@@ -103,3 +103,23 @@
 .trust-name{font-size:21px}
 .trust-body p{font-size:13px}
 }
+
+/* Privacy policy page */
+.privacy-body{padding:110px 4.2vw;display:grid;grid-template-columns:24% 76%}
+.privacy-main{max-width:760px}
+.privacy-main h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(30px,3.4vw,46px);font-weight:400;letter-spacing:-.04em;line-height:1.5;margin:0 0 40px}
+.privacy-lead{font-size:13.5px;line-height:2.25;letter-spacing:.015em;color:var(--muted);margin:0 0 20px}
+.privacy-item{padding:36px 0;border-top:1px solid var(--line)}
+.privacy-item h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:20px;font-weight:400;margin:0 0 18px;display:flex;gap:18px;align-items:baseline}
+.privacy-item h3 span{font-family:inherit;font-size:10px;color:var(--muted);letter-spacing:.14em}
+.privacy-item p{font-size:13.5px;line-height:2.25;letter-spacing:.015em;color:var(--muted);margin:0}
+.privacy-contact{margin-top:22px!important;color:var(--ink)!important}
+.privacy-contact a{border-bottom:1px solid var(--line)}
+.privacy-date{margin:44px 0 0;font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.footer-contact .footer-privacy{font-size:9px;letter-spacing:.08em;color:var(--muted)}
+@media(max-width:800px){
+.privacy-body{padding:80px 22px;grid-template-columns:1fr;gap:50px}
+.privacy-main h2{font-size:28px;margin-bottom:32px}
+.privacy-item{padding:30px 0}
+.privacy-item h3{font-size:18px}
+}
