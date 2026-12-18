@@ -32,10 +32,13 @@ for (const file of htmlFiles) {
   }
 }
 
-const urls = htmlFiles.map((file) => {
-  const path = relative(publicDir.pathname, file).split(sep).join('/').replace(/(^|\/)index\.html$/, '');
-  return `${baseUrl}${path ? `/${path}` : '/'}`;
-}).sort();
+// Pages excluded from the sitemap (e.g. the form thanks page, which is noindex).
+const sitemapExcluded = new Set(['thanks']);
+const urls = htmlFiles
+  .map((file) => relative(publicDir.pathname, file).split(sep).join('/').replace(/(^|\/)index\.html$/, ''))
+  .filter((path) => !sitemapExcluded.has(path))
+  .map((path) => `${baseUrl}${path ? `/${path}` : '/'}`)
+  .sort();
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${url}</loc></url>`).join('\n')}\n</urlset>\n`;
 await writeFile(new URL('sitemap.xml', publicDir), xml);
