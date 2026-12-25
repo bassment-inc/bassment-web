@@ -197,3 +197,12 @@
 .thanks-body{padding:80px 22px;grid-template-columns:1fr;gap:50px}
 .thanks-main h2{font-size:28px;margin-bottom:32px}
 }
+
+/* Year-end notice (temporary: remove on/after 2027-01-04) */
+.year-end-notice{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:24px 0;margin:-20px 0 48px;max-width:760px}
+.year-end-notice h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:19px;font-weight:400;letter-spacing:.02em;margin:0 0 14px}
+.year-end-notice p{font-size:13px;line-height:2.1;letter-spacing:.015em;color:var(--muted);margin:0}
+@media(max-width:800px){
+.year-end-notice{padding:20px 0;margin:-16px 0 42px}
+.year-end-notice h3{font-size:17px}
+}
